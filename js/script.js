@@ -273,6 +273,8 @@ function showQuizResult(bestMatch) {
     quizResult.classList.add("show");
     quizResult.hidden = false;
 
+    quizResult.replaceChildren();
+
     const title = document.createElement("h3");
     title.textContent = "Your Best Match";
 
