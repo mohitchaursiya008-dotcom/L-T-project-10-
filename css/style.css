@@ -541,7 +541,76 @@ footer p {
 
 
 /* =================================
-   12. TABLET RESPONSIVE DESIGN
+   12. THEME TOGGLE AND DARK MODE
+================================ */
+
+.theme-toggle {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #7045e8;
+    transition: 0.3s;
+    line-height: 1;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.15);
+}
+
+body.dark {
+    background-color: #14101f;
+    color: #f2eefb;
+}
+
+body.dark .navbar {
+    background-color: #1d1830;
+}
+
+body.dark .nav-links a {
+    color: #cfc6e0;
+}
+
+body.dark .nav-links a:hover {
+    color: #b39dff;
+}
+
+body.dark .logo {
+    color: #9d7bff;
+}
+
+body.dark .hero {
+    background: linear-gradient(120deg, #241b3d, #331c42);
+}
+
+body.dark .hero h1 span {
+    color: #b39dff;
+}
+
+body.dark .section h2 {
+    color: #f2eefb;
+}
+
+body.dark .feature-card,
+body.dark .profile-card,
+body.dark .form-box,
+body.dark .result-box {
+    background-color: #1d1830;
+}
+
+body.dark .feature-card p,
+body.dark .profile-details p,
+body.dark .section-description {
+    color: #a99cc4;
+}
+
+body.dark footer {
+    background-color: #0d0a18;
+}
+
+
+/* =================================
+   13. TABLET RESPONSIVE DESIGN
 ================================ */
 
 @media (max-width: 900px) {
@@ -570,7 +639,7 @@ footer p {
 }
 
 /* =================================
-   13. MOBILE RESPONSIVE DESIGN
+   14. MOBILE RESPONSIVE DESIGN
 ================================ */
 
 @media (max-width: 600px) {

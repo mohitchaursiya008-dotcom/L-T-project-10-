@@ -326,7 +326,7 @@ quizForm.addEventListener("submit", function (event) {
         location: answers.location,
         budget: answers.budget,
         sleep: answers.sleep,
-        cleanliness: answers.clean,
+        clean: answers.clean,
         noise: answers.noise,
         food: answers.food,
         guests: answers.guests,
@@ -507,3 +507,29 @@ loginForm.addEventListener("submit", function (event) {
 
     loginMessage.textContent = "Welcome back! Login successful (demo).";
 });
+
+
+// ======================================
+// THEME TOGGLE (DARK / LIGHT)
+// ======================================
+
+const themeToggle = document.getElementById("themeToggle");
+
+function applyTheme(theme) {
+    document.body.classList.toggle("dark", theme === "dark");
+}
+
+const savedTheme = localStorage.getItem("roomieTheme");
+
+if (savedTheme) {
+    applyTheme(savedTheme);
+}
+
+if (themeToggle) {
+    themeToggle.addEventListener("click", function () {
+        const isDark = document.body.classList.toggle("dark");
+        const theme = isDark ? "dark" : "light";
+        localStorage.setItem("roomieTheme", theme);
+        themeToggle.textContent = isDark ? "☀️" : "🌙";
+    });
+}
