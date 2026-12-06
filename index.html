@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Roomie - Find Your Perfect Roommate</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">Roomie<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#quiz">Lifestyle Quiz</a></li>
+                <li><a href="#discover">Discover</a></li>
+            </ul>
+
+            <a href="#login" class="nav-btn">Get Started</a>
+
+        </nav>
+    </header>
+
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="tagline">FIND YOUR PERFECT ROOMMATE</p>
+
+            <h1>
+                Find People Who
+                <span>Fit Your Lifestyle.</span>
+            </h1>
+
+            <p class="hero-description">
+                Don't just match people by where they live.
+                Match them by how they live.
+            </p>
+
+            <a href="#quiz" class="main-btn">
+                Find Your Roommate
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+
+        <h2>About Roomie</h2>
+
+        <p>
+            Roomie is a roommate matching platform that
+            connects students and young professionals
+            based on lifestyle, budget, habits and
+            personal preferences.
+        </p>
+
+        <p>
+            Finding a room is easy.
+            Finding someone compatible to share it with
+            is the real challenge.
+        </p>
+
+    </section>
+
+
+    <!-- FEATURES SECTION -->
+    <section id="features" class="section">
+
+        <h2>Our Key Features</h2>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <div class="feature-icon">👤</div>
+                <h3>Personal Profiles</h3>
+                <p>Enter your personal and student information.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Smart Matching</h3>
+                <p>Find roommates according to compatibility.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🧠</div>
+                <h3>Lifestyle Quiz</h3>
+                <p>Share your sleeping, food and living habits.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔍</div>
+                <h3>Discover</h3>
+                <p>Explore different roommate profiles.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Dashboard</h3>
+                <p>Manage your profiles and matches.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🤝</div>
+                <h3>Connection Requests</h3>
+                <p>Send requests to potential roommates.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LIFESTYLE QUESTIONNAIRE -->
+    <section id="quiz" class="section">
+
+        <h2>Lifestyle Questionnaire</h2>
+
+        <p>
+            Tell us about your daily habits
+            to find a compatible roommate.
+        </p>
+
+        <form id="quizForm" class="form-box">
+
+            <label>Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>College</label>
+            <input type="text" id="college" placeholder="Enter your college" required>
+
+            <label>Location</label>
+            <input type="text" id="location" placeholder="Enter your city" required>
+
+            <label>Sleeping Schedule</label>
+            <select id="sleep" required>
+                <option value="">Choose an option</option>
+                <option value="early">Early Sleeper</option>
+                <option value="late">Late Sleeper</option>
+            </select>
+
+            <label>Cleanliness Preference</label>
+            <select id="clean" required>
+                <option value="">Choose an option</option>
+                <option value="high">Very Clean</option>
+                <option value="medium">Moderately Clean</option>
+                <option value="low">Relaxed</option>
+            </select>
+
+            <label>Noise Preference</label>
+            <select id="noise" required>
+                <option value="">Choose an option</option>
+                <option value="quiet">Quiet Environment</option>
+                <option value="normal">Normal Noise</option>
+            </select>
+
+            <label>Food Preference</label>
+            <select id="food" required>
+                <option value="">Choose an option</option>
+                <option value="veg">Vegetarian</option>
+                <option value="nonveg">Non-Vegetarian</option>
+                <option value="both">Both</option>
+            </select>
+
+            <label>Monthly Budget (₹)</label>
+            <input type="number" id="budget" placeholder="Example: 8000" min="1" required>
+
+            <label>Guest Preference</label>
+            <select id="guest" required>
+                <option value="">Choose an option</option>
+                <option value="rare">Rarely</option>
+                <option value="sometimes">Sometimes</option>
+                <option value="often">Frequently</option>
+            </select>
+
+            <button type="submit" class="main-btn full-btn">
+                Find My Match
+            </button>
+
+        </form>
+
+        <div id="result" class="result-box" hidden>
+            <!-- Quiz match result will be shown here -->
+        </div>
+
+    </section>
+
+
+    <!-- DISCOVER ROOMMATES -->
+    <section id="discover" class="section">
+
+        <h2>Discover Roommates</h2>
+
+        <p>Meet some potential roommates.</p>
+
+        <div id="matches-container" class="profile-container">
+            <!-- Matched roommate cards will be rendered here by js/script.js -->
+        </div>
+
+    </section>
+
+
+    <!-- LOGIN SECTION -->
+    <section id="login" class="section login-section">
+
+        <h2>Welcome to Roomie</h2>
+
+        <form id="loginForm" class="form-box">
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter your password" required>
+
+            <button type="submit" class="main-btn full-btn">
+                Login
+            </button>
+
+        </form>
+
+        <p id="loginMessage"></p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>Roomie<span>.</span></h2>
+
+        <p>A better living experience begins with the right match.</p>
+
+        <div class="footer-line"></div>
+
+        <p>Group 10 | L&T EduTech Project</p>
+
+        <p>Presented by: Sanvi, Shreya, Mohit and Sakshi</p>
+
+        <p>© 2026 Roomie. All rights reserved.</p>
+
+    </footer>
+
+
+    <!-- Connect JavaScript file -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
