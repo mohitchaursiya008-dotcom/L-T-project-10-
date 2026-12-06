@@ -1,0 +1,605 @@
+
+/* =================================
+   1. GENERAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background-color: #f8f6ff;
+    color: #29233d;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   2. NAVIGATION BAR
+================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 8%;
+    background-color: white;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #7045e8;
+    text-decoration: none;
+}
+
+.logo span,
+footer span {
+    color: #ff729a;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #29233d;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #7045e8;
+}
+
+.nav-btn {
+    background-color: #7045e8;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background-color: #5230b8;
+}
+
+
+/* =================================
+   3. HOME SECTION
+================================= */
+
+.hero {
+    min-height: 540px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 70px 8%;
+
+    background: linear-gradient(
+        120deg,
+        #e8ddff,
+        #fce5ef
+    );
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tagline,
+.section-tag {
+    color: #7045e8;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #7045e8;
+}
+
+.hero-description {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background-color: #7045e8;
+    color: white;
+
+    padding: 13px 25px;
+    border: none;
+    border-radius: 25px;
+
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background-color: #5230b8;
+    transform: translateY(-2px);
+}
+
+.hero-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-circle {
+    width: 300px;
+    height: 300px;
+
+    border-radius: 50%;
+    background-color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 20px;
+
+    box-shadow: 0 10px 30px rgba(112, 69, 232, 0.15);
+}
+
+.hero-circle span {
+    font-size: 75px;
+}
+
+.hero-circle h2 {
+    color: #7045e8;
+}
+
+
+/* =================================
+   4. COMMON SECTIONS
+================================= */
+
+.section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 34px;
+    color: #29233d;
+    margin: 10px 0;
+}
+
+.section-description {
+    color: #777;
+    margin: 10px auto 30px;
+}
+
+
+/* =================================
+   5. ABOUT SECTION
+================================= */
+
+.about {
+    background-color: white;
+}
+
+.about-text {
+    max-width: 750px;
+    margin: 20px auto;
+    font-size: 18px;
+    color: #666;
+}
+
+.about-highlight {
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 20px;
+
+    background-color: #eee8ff;
+    border-left: 5px solid #7045e8;
+
+    border-radius: 10px;
+    font-weight: bold;
+    color: #7045e8;
+}
+
+
+/* =================================
+   6. FEATURES SECTION
+================================= */
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 30px 20px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+}
+
+.feature-icon {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.feature-card h3 {
+    color: #7045e8;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: #777;
+}
+
+
+/* =================================
+   7. QUIZ AND LOGIN FORMS
+================================= */
+
+.quiz-section {
+    background-color: #eee8ff;
+}
+
+.form-box {
+    max-width: 520px;
+
+    margin: 30px auto;
+    padding: 30px;
+
+    background-color: white;
+    border-radius: 15px;
+
+    text-align: left;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.form-box label {
+    display: block;
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+.form-box input,
+.form-box select {
+    width: 100%;
+    padding: 12px;
+
+    margin-top: 7px;
+
+    border: 1px solid #ddd;
+    border-radius: 8px;
+
+    outline: none;
+    font-size: 15px;
+}
+
+.form-box input:focus,
+.form-box select:focus {
+    border-color: #7045e8;
+    box-shadow: 0 0 0 2px rgba(112, 69, 232, 0.12);
+}
+
+.full-btn {
+    width: 100%;
+    margin-top: 25px;
+}
+
+
+/* =================================
+   8. MATCHING RESULT
+================================= */
+
+.result-box {
+    max-width: 520px;
+
+    margin: 20px auto;
+    padding: 25px;
+
+    background-color: white;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+
+    display: none;
+}
+
+.result-box h3 {
+    color: #7045e8;
+    margin-bottom: 10px;
+}
+
+.result-box strong {
+    color: #7045e8;
+    font-size: 30px;
+}
+
+.result-box p {
+    margin: 8px 0;
+}
+
+
+/* =================================
+   9. ROOMMATE PROFILES
+================================= */
+
+.profile-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.profile-card {
+    background-color: white;
+
+    padding: 25px;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+
+    transition: 0.3s;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+}
+
+.profile-avatar {
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 15px;
+
+    border-radius: 50%;
+    background-color: #7045e8;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.avatar-pink {
+    background-color: #ed76a4;
+}
+
+.avatar-orange {
+    background-color: #f0a14d;
+}
+
+.profile-card h3 {
+    color: #7045e8;
+}
+
+.student-label {
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.profile-details {
+    text-align: left;
+    margin-top: 15px;
+}
+
+.profile-details p {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.connect-btn {
+    width: 100%;
+
+    margin-top: 20px;
+    padding: 12px;
+
+    border: none;
+    border-radius: 25px;
+
+    background-color: #7045e8;
+    color: white;
+
+    font-size: 15px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.connect-btn:hover {
+    background-color: #5230b8;
+}
+
+
+/* =================================
+   10. LOGIN SECTION
+================================= */
+
+.login-section {
+    background-color: #eee8ff;
+}
+
+.demo-note {
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    margin-top: 15px;
+}
+
+#loginMessage {
+    text-align: center;
+    color: #21864c;
+    margin-top: 15px;
+}
+
+
+/* =================================
+   11. FOOTER
+================================= */
+
+footer {
+    background-color: #211b38;
+    color: white;
+
+    text-align: center;
+    padding: 40px 15px;
+}
+
+footer h2 {
+    font-size: 30px;
+    color: white;
+}
+
+footer p {
+    margin-top: 12px;
+    color: #ddd;
+}
+
+.footer-line {
+    width: 80%;
+    height: 1px;
+
+    background-color: #625a78;
+    margin: 25px auto;
+}
+
+
+/* =================================
+   12. TABLET RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 18px 4%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 60px 5%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .feature-container,
+    .profile-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =================================
+   13. MOBILE RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-circle {
+        width: 230px;
+        height: 230px;
+    }
+
+    .hero-circle span {
+        font-size: 55px;
+    }
+
+    .section {
+        padding: 50px 5%;
+    }
+
+    .section h2 {
+        font-size: 28px;
+    }
+
+    .feature-container,
+    .profile-container {
+        grid-template-columns: 1fr;
+    }
+
+    .form-box {
+        padding: 20px;
+    }
+
+}
